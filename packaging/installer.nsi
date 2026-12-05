@@ -16,7 +16,7 @@ SetCompressorDictSize 64
   !define APP_VERSION "1.1.0"
 !endif
 !define APP_NAME      "AlexGPT"
-!define APP_PUBLISHER "ALEXaloysha"
+!define APP_PUBLISHER "MechtaFork"
 !define APP_EXE       "AlexGPT.exe"
 !define APP_REGKEY    "Software\${APP_NAME}"
 !define UNINST_KEY    "Software\Microsoft\Windows\CurrentVersion\Uninstall\${APP_NAME}"

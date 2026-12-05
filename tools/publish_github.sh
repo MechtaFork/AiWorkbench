@@ -15,7 +15,7 @@
 # файлов по всей истории:
 #   - gmail автора   -> анонимная почта аккаунта GitHub;
 #   - адрес Gitea    -> gitea.local;
-#   - полное имя     -> ник ALEXalesha.
+#   - полное имя     -> ник MechtaFork.
 # Ни одна из этих строк не записана здесь: почта берётся из git config user.email,
 # адрес - из remote origin, имя - из git config publish.privateName (локальная
 # настройка, в историю не попадает). Строкой в скрипте личное однажды уже уехало на
@@ -30,7 +30,7 @@
 set -euo pipefail
 
 export PATH="$PATH:/c/Program Files/GitHub CLI"
-REPO=ALEXalesha/AiWorkbench
+REPO=MechtaFork/AiWorkbench
 PRIVATE_EMAIL="$(git config user.email)"
 PUBLIC_EMAIL=203467574+MechtaFork@users.noreply.github.com
 LAN_GITEA="$(git remote get-url origin | sed -E 's#^[a-z]+://([^/:]+).*#\1#')"
