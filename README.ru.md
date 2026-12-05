@@ -6,9 +6,9 @@
 
 **Локальный ИИ-комбайн для Windows: чат через LM Studio, свои нейросети на PyTorch, обученные с нуля (переводчик, NER, тональность, спам), и рисование на SDXL-Turbo.**
 
-[Скачать для Windows](https://github.com/ALEXalesha/AiWorkbench/releases/latest) &nbsp;·&nbsp; [English](README.md)
+[Скачать для Windows](https://github.com/MechtaFork/AiWorkbench/releases/latest) &nbsp;·&nbsp; [English](README.md)
 
-[![Status](https://img.shields.io/badge/status-stable-brightgreen)](#) [![Release](https://img.shields.io/github/v/release/ALEXalesha/AiWorkbench)](https://github.com/ALEXalesha/AiWorkbench/releases/latest) [![CI](https://github.com/ALEXalesha/AiWorkbench/actions/workflows/ci.yml/badge.svg)](https://github.com/ALEXalesha/AiWorkbench/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![PyQt6](https://img.shields.io/badge/PyQt6-41CD52?logo=qt&logoColor=white)](https://www.riverbankcomputing.com/software/pyqt/) [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/) [![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)](https://flask.palletsprojects.com/) [![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
+[![Status](https://img.shields.io/badge/status-stable-brightgreen)](#) [![Release](https://img.shields.io/github/v/release/MechtaFork/AiWorkbench)](https://github.com/MechtaFork/AiWorkbench/releases/latest) [![CI](https://github.com/MechtaFork/AiWorkbench/actions/workflows/ci.yml/badge.svg)](https://github.com/MechtaFork/AiWorkbench/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![PyQt6](https://img.shields.io/badge/PyQt6-41CD52?logo=qt&logoColor=white)](https://www.riverbankcomputing.com/software/pyqt/) [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/) [![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)](https://flask.palletsprojects.com/) [![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
 
 Код, тесты и документация этого проекта написаны Claude (Anthropic) в Claude Code. Идеи, проверка и решения - Алексей.
 
@@ -23,7 +23,7 @@
 
 ## Скачать
 
-Готовые сборки лежат в [релизах](https://github.com/ALEXalesha/AiWorkbench/releases/latest):
+Готовые сборки лежат в [релизах](https://github.com/MechtaFork/AiWorkbench/releases/latest):
 
 - `AlexGPT-<версия>-setup.exe` (433 МБ) - установщик. Ставится без прав администратора в `%LOCALAPPDATA%\Programs\AlexGPT`, создаёт ярлыки.
 - `AlexGPT-<версия>-portable.zip` (540 МБ) - распаковать куда угодно и запустить `AlexGPT.exe`. Настройки и чаты хранятся в папке `data` рядом с exe.

@@ -1,7 +1,7 @@
 # Changelog
 
 What changed for the user in each release. The full text of each release, in English and
-Russian, is on the [releases page](https://github.com/ALEXalesha/AiWorkbench/releases).
+Russian, is on the [releases page](https://github.com/MechtaFork/AiWorkbench/releases).
 
 ## 1.4.0 - 2026-09-25 - The window opens where it was closed, at the same size
 
@@ -21,6 +21,6 @@ The portable zip of this build is a real zip again: the build script packs it wi
 
 First public release on GitHub.
 
-**Guess the drawing reads several symbols.** The network was trained on single symbols and used to see the whole canvas as one 28×28 frame, so "65" came out as "W". The server now cuts the drawing into symbols and reads the string as a number or a word; "10", "101", "70", "ABC" are read reliably. How it works: [README](https://github.com/ALEXalesha/Neural-Network#reading-several-symbols-from-one-drawing).
+**Guess the drawing reads several symbols.** The network was trained on single symbols and used to see the whole canvas as one 28×28 frame, so "65" came out as "W". The server now cuts the drawing into symbols and reads the string as a number or a word; "10", "101", "70", "ABC" are read reliably. How it works: [README](https://github.com/MechtaFork/Neural-Network#reading-several-symbols-from-one-drawing).
 
 **LM Studio is faster to reach.** The app always calls `127.0.0.1`: Windows tries `localhost` over IPv6 first and spent about 2 seconds on that on every request. A stopped LM Studio is now detected in 0.5 s instead of 2.

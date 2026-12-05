@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Публикация на GitHub: https://github.com/ALEXalesha/AiWorkbench
+# Публикация на GitHub: https://github.com/MechtaFork/AiWorkbench
 #
 #   bash tools/publish_github.sh            # только код
 #   bash tools/publish_github.sh vX.Y.Z     # код и тег
@@ -32,11 +32,11 @@ set -euo pipefail
 export PATH="$PATH:/c/Program Files/GitHub CLI"
 REPO=ALEXalesha/AiWorkbench
 PRIVATE_EMAIL="$(git config user.email)"
-PUBLIC_EMAIL=203467574+ALEXalesha@users.noreply.github.com
+PUBLIC_EMAIL=203467574+MechtaFork@users.noreply.github.com
 LAN_GITEA="$(git remote get-url origin | sed -E 's#^[a-z]+://([^/:]+).*#\1#')"
 PUBLIC_GITEA='gitea.local'
 PRIVATE_NAME="$(git config --get publish.privateName || true)"
-PUBLIC_NAME=ALEXalesha
+PUBLIC_NAME=MechtaFork
 TAG="${1:-}"
 
 cd "$(dirname "$0")/.."
